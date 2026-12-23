@@ -15,7 +15,16 @@ Complete [SDEV1201](https://www.nait.ca/creditcourse?coursecode=SDEV1201) before
 ```mermaid
 flowchart TD
     SDEV1201["SDEV1201"] --> course["ITBA1507<br/>Evidence-Based Data Analysis"]
+    course --> ITBA2007["ITBA2007"]
+    course --> ITBA2126["ITBA2126"]
+    course --> ITBA3060["ITBA3060"]
 ```
+
+## Courses that require ITBA1507
+
+- [ITBA2007 · Data-Driven Decision Support](https://github.com/NAIT-ITBA2007)
+- [ITBA2126 · User Experience (UX) Strategy](https://github.com/NAIT-ITBA2126)
+- [ITBA3060 · IT Business Analysis Capstone](https://github.com/NAIT-ITBA3060)
 
 ## ITBA links
 
